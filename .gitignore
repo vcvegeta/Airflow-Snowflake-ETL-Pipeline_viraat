@@ -1,0 +1,23 @@
+# --- Airflow runtime folders ---
+logs/
+__pycache__/
+*.log
+*.pid
+*.sqlite
+airflow.db
+
+# --- Airflow config ---
+config/
+plugins/__pycache__/
+
+# --- Local environment & IDE settings ---
+.env
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# --- Docker cache or intermediate files ---
+*.bak
+*.tmp
+
